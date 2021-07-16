@@ -11,6 +11,7 @@ steps:
 - [ ] package release (with docs hosted via ReadTheDocs) and data generator available via package
 
 Todo items:
+- [x] Additional sections in help content
 
 - [ ] fixup consistency of arg naming for withColumn, withColumnSpec, withColumnSpecs
 
