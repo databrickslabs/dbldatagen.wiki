@@ -7,8 +7,8 @@ It supports all major functionality and is code complete
 ## Roadmap for initial release
 
 steps:
-- soft release (with docs hosted as GitHub pages)
-- package release (with docs hosted via ReadTheDocs) and data generator available via package
+- [ ] soft release (with docs hosted as GitHub pages)
+- [ ] package release (with docs hosted via ReadTheDocs) and data generator available via package
 
 Todo items:
 
