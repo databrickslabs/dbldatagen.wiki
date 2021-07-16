@@ -21,5 +21,5 @@ Todo items:
 - [ ] addition of doc sections on CDC and multi-table data generation
 
 ## Online Help
-- [ ] Goto Github pages 
-- [ ] click on deployment link to access latest help
+- Goto Github pages 
+- click on deployment link to access latest help
