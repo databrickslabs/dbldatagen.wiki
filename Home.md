@@ -12,14 +12,14 @@ steps:
 
 Todo items:
 
-- fixup consistency of arg naming for withColumn, withColumnSpec, withColumnSpecs
+- [ ] fixup consistency of arg naming for withColumn, withColumnSpec, withColumnSpecs
 
-- fixup of function names for consistency (will follow PySpark SQL conventions)
-  - fixup of public API method names (should be very few remaining) => will adopt camelCase throughout
-  - fixup of private method names => will adopt camelCase thoughout
+- [ ] fixup of function names for consistency (will follow PySpark SQL conventions)
+  - [ ] fixup of public API method names (should be very few remaining) => will adopt camelCase throughout
+  - [ ] fixup of private method names => will adopt camelCase thoughout
  
-- addition of doc sections on CDC and multi-table data generation
+- [ ] addition of doc sections on CDC and multi-table data generation
 
 ## Online Help
-- Goto Github pages 
-- click on deployment link to access latest help
+- [ ] Goto Github pages 
+- [ ] click on deployment link to access latest help
