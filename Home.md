@@ -19,3 +19,7 @@ Todo items:
   - fixup of private method names => will adopt camelCase thoughout
  
 - addition of doc sections on CDC and multi-table data generation
+
+## Online Help
+Goto Github pages 
+click on deployment link to access latest help
