@@ -21,5 +21,5 @@ Todo items:
 - [ ] addition of doc sections on CDC and multi-table data generation
 
 ## Online Help
-- Goto Github pages 
-- click on deployment link to access latest help
+- Goto [Github pages](https://github.com/databrickslabs/dbldatagen/deployments/activity_log?environment=github-pages)
+- click on `view deployment` link to access latest help
