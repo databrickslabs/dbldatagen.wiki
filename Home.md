@@ -1,6 +1,6 @@
 Welcome to the data-generator wiki!
 
-The Databricks data generator is available as public preview at present. 
+The Databricks data generator (`dbldatagen`) is available as public preview at present. 
 
 It supports all major functionality and is code complete
 
